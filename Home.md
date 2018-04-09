@@ -9,3 +9,8 @@ In the first case you have to check the 1D checkbox and in the second case you h
 Depending on your population size the result may differ.
 
 ![](https://github.com/edionu97/PSO-SSGA/blob/master/Images/search.gif)
+
+### 3.Progress bar
+If data is too big you will see a progress bar on top of the window
+
+![](https://github.com/edionu97/PSO-SSGA/blob/master/Images/progress%20bar.gif)
