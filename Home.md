@@ -4,3 +4,8 @@ A data-source is any file  which have on the first line one number N  and a line
 In the first case you have to check the 1D checkbox and in the second case you have to check the 2D box.
 
 ![](https://github.com/edionu97/PSO-SSGA/blob/master/Images/choosing%20data.gif) 
+
+### 2.Choose the dimesion of the population and the algorithm.
+Depending on your population size the result may differ.
+
+![](https://github.com/edionu97/PSO-SSGA/blob/master/Images/search.gif)
