@@ -1,0 +1,6 @@
+### 1.Choose a data source for the algorithm
+
+A data-source is any file  which have on the first line one number N  and a line of N numbers or which have on the first line one number N, on the second line on number M and then N * M numbers.
+In the first case you have to check the 1D checkbox and in the second case you have to check the 2D box.
+
+![](https://github.com/edionu97/PSO-SSGA/blob/master/Images/choosing%20data.gif) 
